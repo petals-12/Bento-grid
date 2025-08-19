@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>NFT Preview Card</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" />
+  <link href="https://fonts.googleapis.com/css2?family=Outfit:wght@300;400;600&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="./style.css" />
+  <link rel="icon" type="image/png" sizes="32x32" href="images/favicon-32x32.png">
+</head>
+<body class="bg-dark d-flex align-items-center justify-content-center min-vh-100">
+
+  <div class="card nft-card text-white p-3 rounded-4 border-0 shadow-lg" style="max-width: 350px;">
+    <div class="position-relative">
+      <img src="images/image-equilibrium.jpg" class="img-fluid rounded-3" alt="NFT preview">
+      <div class="overlay position-absolute top-0 start-0 w-100 h-100 d-flex align-items-center justify-content-center rounded-3">
+        <img src="images/icon-view.svg" alt="view icon">
+      </div>
+    </div>
+    <h5 class="mt-4 fw-semibold hover-text">Equilibrium #3429</h5>
+    <p class="text-secondary small">Our Equilibrium collection promotes balance and calm.</p>
+    <div class="d-flex justify-content-between align-items-center mt-3 mb-3">
+      <div class="d-flex align-items-center gap-2">
+        <img src="images/icon-ethereum.svg" alt="Ethereum" />
+        <span class="text-info fw-semibold">0.041 ETH</span>
+      </div>
+      <div class="d-flex align-items-center gap-2">
+        <img src="images/icon-clock.svg" alt="Clock" />
+        <span class="text-secondary small">3 days left</span>
+      </div>
+    </div>
+    <hr class="border-secondary" />
+    <div class="d-flex align-items-center gap-3">
+      <img src="images/image-avatar.png" class="rounded-circle border border-light" alt="avatar" width="35" height="35">
+      <p class="mb-0 small text-secondary">
+        Creation of <span class="hover-text">Jules Wyvern</span>
+      </p>
+    </div>
+  </div>
+
+</body>
+</html>

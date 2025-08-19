@@ -1,0 +1,42 @@
+    body {
+      font-family: 'Segoe UI', sans-serif;
+    }
+    .hero {
+      background: #f8f9fa;
+      padding: 4rem 0;
+      text-align: left;
+    }
+    .hero img {
+      max-width: 100%;
+    }
+    .features i {
+      font-size: 2rem;
+      color: #28c76f;
+    }
+    .feature-box {
+      padding: 1rem;
+      text-align: center;
+    }
+    .articles img {
+      width: 100%;
+      height: auto;
+    }
+    footer {
+      background: #1f1f2e;
+      color: #fff;
+      padding: 2rem 0;
+    }
+    .btn-invite {
+      background-color: #28c76f;
+      color: white;
+      border: none;
+    }
+    .btn-invite:hover {
+      background-color: #22b46a;
+    }
+    @media (max-width:1024px) {
+        body{
+            
+        }
+        
+    }

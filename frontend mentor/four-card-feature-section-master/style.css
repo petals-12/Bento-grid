@@ -1,0 +1,43 @@
+body {
+  background-color: hsl(0, 0%, 98%);
+  font-family: 'Poppins', sans-serif;
+}
+
+h1 {
+  font-weight: 200;
+}
+
+h2 {
+  font-weight: 600;
+}
+
+.card {
+  border-radius: 10px;
+  padding: 20px;
+}
+
+.supervisor-card {
+  border-top: 5px solid hsl(180, 62%, 55%);
+}
+
+.team-card {
+  border-top: 5px solid hsl(0, 78%, 62%);
+}
+
+.karma-card {
+  border-top: 5px solid hsl(34, 97%, 64%);
+}
+
+.calculator-card {
+  border-top: 5px solid hsl(212, 86%, 64%);
+}
+
+.card img {
+  width: 50px;
+}
+
+@media (max-width: 768px) {
+  .card {
+    text-align: left;
+  }
+}

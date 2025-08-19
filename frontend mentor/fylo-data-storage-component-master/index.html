@@ -1,0 +1,50 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Fylo Storage Component</title>
+  <link href="https://fonts.googleapis.com/css2?family=Raleway:wght@400;700&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="./style.css">
+
+</head>
+<body>
+  <div class="container">
+    
+    <div class="left-box">
+      <div class="logo">
+        <img src="./images/logo.svg" alt="logo" />
+        <span>Fylo</span>
+      </div>
+      <div class="icons">
+        <img src="./images/icon-document.svg" alt="file" />
+        <img src="./images/icon-folder.svg" alt="folder" />
+        <img src="./images/icon-upload.svg" alt="upload" />
+        
+      </div>
+    </div>
+
+    
+    <div class="right-box">
+      <div class="remaining-box">
+        185<span><small>GB LEFT</small></span>
+      </div>
+      <p>You’ve used <strong>815 GB</strong> of your storage</p>
+      <div class="progress-bar-container">
+         <input type="range" name="total"   style="width:380px; background: linear-gradient(to right, #ff4c91, #ff8a56);" id="count" min="0" max="1000" step="30">
+        <div class="progress-bar" id="progress-bar">
+          <div class="circle"></div>
+        </div>
+      </div>
+      <div class="range-labels">
+        
+        <span>0 GB</span>
+       
+        <span>1000 GB</span>
+      </div>
+    </div>
+  </div>
+
+  
+</body>
+</html>
